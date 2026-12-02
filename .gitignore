@@ -1,0 +1,3 @@
+standalone/fskey
+*.o
+*.bak*
