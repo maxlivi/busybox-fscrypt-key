@@ -38,7 +38,9 @@ The format is not compatible with Google's `fscrypt` tool (on purpose: no metada
 
 ## Install
 
-Copy the applet into a BusyBox source tree:
+Prebuilt static binaries for Linux x86-64 are attached to each [GitHub release](https://github.com/maxlivi/busybox-fscrypt-key/releases): `busybox-linux-amd64` (BusyBox built with uClibc-ng, including `fscrypt_key`) and `fskey-linux-amd64` (the standalone tool), with `SHA256SUMS`.
+
+To build your own, copy the applet into a BusyBox source tree:
 
 ```
 cp fscrypt_key.c /path/to/busybox/util-linux/
